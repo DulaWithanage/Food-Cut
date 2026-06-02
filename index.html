@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Cutting Game - Chop Chop!</title>
+    <link rel="icon" type="image/png" href="image/logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- PAGE 1: HOME PAGE -->
+    <div id="homePage" class="page active">
+        <div class="home-container">
+            <!-- Logo -->
+            <div class="logo-container">
+                <img src="image/logo.png" alt="Game Logo" class="game-logo">
+            </div>
+
+            <!-- Game Title -->
+            <h1 class="game-title">🍽️ FOOD CUTTING GAME 🔪</h1>
+            <p class="tagline">Chop! Chop! Don't miss the food!</p>
+
+            <!-- Play Button -->
+            <button id="startGameBtn" class="play-btn">
+                🎮 START GAME 🎮
+            </button>
+
+            <!-- Game Stats Preview -->
+            <div class="stats-preview">
+                <div class="stat-card">
+                    <div class="stat-icon">⏱️</div>
+                    <div class="stat-info">
+                        <h3>60 Seconds</h3>
+                        <p>Survive to win!</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">❤️</div>
+                    <div class="stat-info">
+                        <h3>5 Lives</h3>
+                        <p>Don't lose them all!</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-info">
+                        <h3>Combo System</h3>
+                        <p>Cut faster = more points!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Instructions (Hidden face surprise) -->
+            <div class="instructions-home">
+                <h2>📖 HOW TO PLAY</h2>
+                <div class="instruction-list">
+                    <div class="instruction-item">
+                        <span class="icon">✂️</span>
+                        <span>Click on food to cut it</span>
+                    </div>
+                    <div class="instruction-item">
+                        <span class="icon">💣</span>
+                        <span>Don't cut the bomb! (-1 life)</span>
+                    </div>
+                    <div class="instruction-item">
+                        <span class="icon">💨</span>
+                        <span>Missing food = lose life</span>
+                    </div>
+                    <div class="instruction-item">
+                        <span class="icon">🏆</span>
+                        <span>Survive 60 seconds to WIN!</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PAGE 2: GAME PAGE -->
+    <div id="gamePage" class="page">
+        <div class="game-container">
+            <!-- Back to Home Button -->
+            <button id="backToHomeBtn" class="back-home-btn">← Back to Home</button>
+            
+            <h1>🍽️ Food Cutting Game 🔪</h1>
+            
+            <div class="game-stats">
+                <div class="stat">
+                    <span class="stat-label">Score:</span>
+                    <span class="stat-value" id="score">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Lives:</span>
+                    <span class="stat-value" id="lives">5</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Combo:</span>
+                    <span class="stat-value" id="combo">0</span>
+                </div>
+            </div>
+            
+            <!-- Timer Bar -->
+            <div class="timer-container">
+                <div class="timer-label">⏱️ TIME LEFT ⏱️</div>
+                <div class="timer-bar-bg">
+                    <div class="timer-bar-fill" id="timerFill"></div>
+                </div>
+                <div class="timer-text" id="timerText">60s</div>
+            </div>
+            
+            <canvas id="gameCanvas" width="800" height="500"></canvas>
+            
+            <div class="game-controls">
+                <button id="startBtn" class="game-btn">Start Game</button>
+                <button id="resetBtn" class="game-btn">Reset</button>
+            </div>
+            
+            <div class="instructions">
+                <p>✂️ Click on food items to cut them! ✂️</p>
+                <p>💣 Don't cut the bomb (lose 1 life)</p>
+                <p>💨 Missing food = lose life</p>
+                <p>⚡ Combo increases with quick cuts! ⚡</p>
+                <p>⏰ Survive 60 seconds to WIN! ⏰</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
